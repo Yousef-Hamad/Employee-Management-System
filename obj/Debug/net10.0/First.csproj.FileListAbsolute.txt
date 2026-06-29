@@ -1,0 +1,14 @@
+E:\First\bin\Debug\net10.0\First.exe
+E:\First\bin\Debug\net10.0\First.deps.json
+E:\First\bin\Debug\net10.0\First.runtimeconfig.json
+E:\First\bin\Debug\net10.0\First.dll
+E:\First\bin\Debug\net10.0\First.pdb
+E:\First\obj\Debug\net10.0\First.GeneratedMSBuildEditorConfig.editorconfig
+E:\First\obj\Debug\net10.0\First.AssemblyInfoInputs.cache
+E:\First\obj\Debug\net10.0\First.AssemblyInfo.cs
+E:\First\obj\Debug\net10.0\First.csproj.CoreCompileInputs.cache
+E:\First\obj\Debug\net10.0\First.dll
+E:\First\obj\Debug\net10.0\refint\First.dll
+E:\First\obj\Debug\net10.0\First.pdb
+E:\First\obj\Debug\net10.0\First.genruntimeconfig.cache
+E:\First\obj\Debug\net10.0\ref\First.dll
